@@ -1,9 +1,9 @@
 const cacheName = "Hortifrut-Aventura Hortifrut-7.7";
 const contentToCache = [
-    "Build/version9.1.loader.js",
-    "Build/version9.1.framework.js.unityweb",
-    "Build/version9.1.data.unityweb",
-    "Build/version9.1.wasm.unityweb",
+    "Build/version12.loader.js",
+    "Build/version12.framework.js.unityweb",
+    "Build/version12.data.unityweb",
+    "Build/version12.wasm.unityweb",
     "TemplateData/style.css"
 
 ];
